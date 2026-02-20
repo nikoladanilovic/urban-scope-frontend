@@ -1,9 +1,9 @@
 import { useContext } from 'react';
-import EventsContext from '../context/events.jsx';
 import { useNavigate } from "react-router-dom";
+import AuthContext from '../context/AuthContext.jsx';
 
 function LoginComponent() {
-  const {user, loggedInUser} = useContext(EventsContext);
+  const {user, loggedInUser} = useContext(AuthContext);
   const navigate = useNavigate();
 
   const handleLogin = async (e) => {

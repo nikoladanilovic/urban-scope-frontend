@@ -1,16 +1,16 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import { EventsProvider} from './context/events.jsx';
 import { BrowserRouter } from 'react-router-dom';
+import AppProvider from './context/AppProviders.jsx';
 
 import App from './App.jsx'
 
 createRoot(document.getElementById('root')).render(
-  <EventsProvider>
+  <AppProvider>
     <StrictMode>
       <BrowserRouter>
         <App />
       </BrowserRouter>
     </StrictMode>
-  </EventsProvider>,
+  </AppProvider>,
 )
